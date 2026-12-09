@@ -33,7 +33,7 @@ services:
 
   dstu2:
     container_name: dstu2
-    image: public.ecr.aws/interoperabilityinstitute/meld/api:latest
+    image: ghcr.io/interop-community/meld/api:latest
     ports:
       - "8078:8078"
     environment:
@@ -56,7 +56,7 @@ services:
 
   stu3:
     container_name: stu3
-    image: public.ecr.aws/interoperabilityinstitute/meld/api:latest
+    image: ghcr.io/interop-community/meld/api:latest
     ports:
       - "8079:8079"
     environment:
@@ -84,7 +84,7 @@ services:
 
   r4:
     container_name: r4
-    image: public.ecr.aws/interoperabilityinstitute/meld/api:latest
+    image: ghcr.io/interop-community/meld/api:latest
     ports:
       - "8070:8070"
     environment:
@@ -107,7 +107,7 @@ services:
 
   r5:
     container_name: r5
-    image: public.ecr.aws/interoperabilityinstitute/meld/api:latest
+    image: ghcr.io/interop-community/meld/api:latest
     ports:
       - "8071:8071"
     environment:
@@ -129,7 +129,7 @@ services:
   
   sandbox:
     container_name: sandbox
-    image: public.ecr.aws/interoperabilityinstitute/meld/sandbox-manager:local       
+    image: ghcr.io/interop-community/meld/sandbox-manager:local       
     ports:
       - "3001:3000"   
     depends_on:
@@ -141,14 +141,14 @@ services:
 
   ehr-app:
     container_name: ehr-app
-    image: public.ecr.aws/interoperabilityinstitute/meld/ehr-app
+    image: ghcr.io/interop-community/meld/ehr-app
     ports:
     -  "3000:3000"
 
 
   sandbox-manager-api:
     container_name: sandbox-manager-api
-    image: public.ecr.aws/interoperabilityinstitute/meld/sandbox-manager-api
+    image: ghcr.io/interop-community/meld/sandbox-manager-api
     ports:
       - "12000:12000"
     environment:
@@ -169,7 +169,7 @@ services:
       
   mysql:
     container_name: mysql
-    image: public.ecr.aws/interoperabilityinstitute/meld/meld-mysql:latest
+    image: ghcr.io/interop-community/meld/meld-mysql:latest
     ports:
       - "3306:3306"
     volumes:
@@ -185,7 +185,7 @@ services:
 
   auth:
     container_name: reference-auth
-    image: public.ecr.aws/interoperabilityinstitute/meld/auth:local
+    image: ghcr.io/interop-community/meld/auth:local
     ports:
       - "8060:8060"
     environment:
@@ -219,13 +219,13 @@ services:
 
   patient-data-manager:
     container_name: patient-data-manager
-    image: public.ecr.aws/interoperabilityinstitute/meld/patient-data-manager
+    image: ghcr.io/interop-community/meld/patient-data-manager
     ports:
       - "8096:8096"
 
   bilirubin-risk-chart:
     container_name: bilirubin-risk-chart
-    image: public.ecr.aws/interoperabilityinstitute/meld/bilirubin-risk-chart
+    image: ghcr.io/interop-community/meld/bilirubin-risk-chart
     ports:
       - "8086:8086"
   
